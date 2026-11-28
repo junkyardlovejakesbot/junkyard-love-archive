@@ -24,6 +24,7 @@ Site: https://junkyardlovejakesbot.github.io/junkyard-love-archive/
   - https://junkyardlovejakesbot.github.io/junkyard-love-archive/assets/clips_index.json
   - https://junkyardlovejakesbot.github.io/junkyard-love-archive/assets/quotes_clean.json
   - https://junkyardlovejakesbot.github.io/junkyard-love-archive/assets/books_index.json
+- Show trailer (49s): What is "The Junkyard Love Podcast?" — https://www.youtube.com/watch?v=syHWzTdoedQ — also embedded on the homepage and /listen/
 - Official listen destinations: YouTube channel (https://www.youtube.com/@TheJunkyardLovePodcast), Spotify show (https://open.spotify.com/show/45J7CBdM8j29doqyBp2bFs), Apple show (https://podcasts.apple.com/us/podcast/the-junkyard-love-podcast/id1489118788), RSS [https://feeds.transistor.fm/the-junkyard-love-podcast](https://feeds.transistor.fm/the-junkyard-love-podcast)
 - This archive is the **canonical public website** for the show. Linktree is not the catalog.
 
