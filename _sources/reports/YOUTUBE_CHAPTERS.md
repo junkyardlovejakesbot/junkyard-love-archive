@@ -694,7 +694,7 @@ YouTube: https://www.youtube.com/watch?v=y4-VWyUL_T0
 ```
 0:00 Tarot as present-moment mirror / God or source / discernment
 42:42 Algorithm feeds, attachments, and addictive scrolling of readings
-48:01 Jacob’s kitchen / breeze story (set for Landon’s trip share)
+48:01 Landon’s mushroom trip: “everything makes sense,” then a bad trip alone in the basement
 49:20 Mushroom trip — deepest fears, feeling alone, propelling the path
 56:26 Alone / lighting / set and setting / integration after
 57:42 Two sides of the coin / Osho chillstep mix / “I don’t exist”

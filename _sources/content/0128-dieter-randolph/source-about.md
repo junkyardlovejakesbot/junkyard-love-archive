@@ -1,0 +1,7 @@
+From the Vault (Recorded Sep 30, 2021): Dieter Randolph on Funerals, Meaning and Quitting the Numbers Game<br>These From the Vault episodes are recordings I thought were corrupt or lost. I found ways to recover them, and this is one of them.
+
+Dieter Randolph (he also goes by DC) is a third-generation minister, ordained in 1994, and a writer. He is the author of Meaningfullfilled: 7 Practical Answers for Finding What Matters and Changing Your Life (2020) and, with his wife Jenny, Branching In: The Journey from Alone to All-One (2016). He writes at Way Past Okay (waypastokay.com).
+
+Dieter joined me from St. Petersburg, Florida. He’s a third-generation minister who has been to more funerals than he can count, and that’s where his book Meaningfullfilled came from: in all those years nobody at a funeral has ever asked him about the person’s credit score, height or salary, yet most of us spend our lives chasing those numbers. If you chase something meaningless, he says, you end up feeling meaningless, too.
+
+We talk about why we hide from death and have lost most of our rites of passage, why everybody is already good at meaningful moments (anything that makes you lose track of time), and learning to embrace the pointless. Dieter talks about not believing in a God that cares about brand recognition, ego as “me when your heart is we,” destination mentality, the phone as a magic rectangle we mostly use for pictures of nachos, and why he’s optimistic about where we’re headed.

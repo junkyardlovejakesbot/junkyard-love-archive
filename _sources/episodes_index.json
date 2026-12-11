@@ -12,7 +12,7 @@
     "0029"
   ],
   "generated": "clip-index-rebuild",
-  "episode_count": 123,
+  "episode_count": 124,
   "episodes": [
     {
       "slug": "0125-fran-frye-shame-sex-mens-mental-health",
@@ -5769,7 +5769,7 @@
         {
           "start": "00:48:01",
           "start_seconds": 2881,
-          "title": "Jacob’s kitchen / breeze story (set for Landon’s trip share)",
+          "title": "Landon’s mushroom trip: “everything makes sense,” then a bad trip alone in the basement",
           "play_start_seconds": 2877,
           "play_start": "00:47:57",
           "play_anchor": "t-00-43-15"
@@ -25815,6 +25815,182 @@
           "source": "published"
         }
       ]
+    },
+    {
+      "slug": "0128-dieter-randolph-from-the-vault-funerals-meaning",
+      "number": "0128",
+      "browse_title": "Funerals, Meaning and Quitting the Numbers Game (From the Vault)",
+      "canonical_title": "From the Vault (Recorded Sep 30, 2021): Dieter Randolph on Funerals, Meaning and Quitting the Numbers Game",
+      "guest": "Dieter Randolph",
+      "duration": "50:24",
+      "duration_seconds": 3024,
+      "date": "2026-12-10",
+      "youtube_id": "_OInu8qOfTQ",
+      "youtube_url": "https://www.youtube.com/watch?v=_OInu8qOfTQ",
+      "spotify_show": "https://open.spotify.com/show/45J7CBdM8j29doqyBp2bFs",
+      "apple_show": "https://podcasts.apple.com/us/podcast/the-junkyard-love-podcast/id1489118788",
+      "rss_url": "https://share.transistor.fm/s/04853f9f",
+      "topics": [
+        {
+          "slug": "awakening-mystical",
+          "title": "Awakening & Mystical Experience"
+        }
+      ],
+      "chapters": [
+        {
+          "start": "00:00:00",
+          "start_seconds": 0,
+          "title": "Intro: From the Vault, recorded September 30, 2021",
+          "play_start_seconds": 0,
+          "play_start": "00:00:00",
+          "play_anchor": "t-00-00-00"
+        },
+        {
+          "start": "00:00:08",
+          "start_seconds": 8,
+          "title": "Welcome, and Dieter’s story: a third-generation minister",
+          "play_start_seconds": 8,
+          "play_start": "00:00:08",
+          "play_anchor": "t-00-00-08"
+        },
+        {
+          "start": "00:00:55",
+          "start_seconds": 55,
+          "title": "Funerals, and what people actually remember about a life (Meaningfullfilled)",
+          "play_start_seconds": 47,
+          "play_start": "00:00:47",
+          "play_anchor": "t-00-00-26"
+        },
+        {
+          "start": "00:05:52",
+          "start_seconds": 352,
+          "title": "Why do we hide from death?",
+          "play_start_seconds": 341,
+          "play_start": "00:05:41",
+          "play_anchor": "t-00-05-40"
+        },
+        {
+          "start": "00:08:26",
+          "start_seconds": 506,
+          "title": "Gratitude, rites of passage and slowing down",
+          "play_start_seconds": 506,
+          "play_start": "00:08:26",
+          "play_anchor": "t-00-08-26"
+        },
+        {
+          "start": "00:09:51",
+          "start_seconds": 591,
+          "title": "Everybody is already good at meaningful moments",
+          "play_start_seconds": 577,
+          "play_start": "00:09:37",
+          "play_anchor": "t-00-09-12"
+        },
+        {
+          "start": "00:13:04",
+          "start_seconds": 784,
+          "title": "The carrot on a stick, and coming to spirituality late",
+          "play_start_seconds": 762,
+          "play_start": "00:12:42",
+          "play_anchor": "t-00-12-18"
+        },
+        {
+          "start": "00:15:56",
+          "start_seconds": 956,
+          "title": "Something bigger than you, and serving other people",
+          "play_start_seconds": 932,
+          "play_start": "00:15:32",
+          "play_anchor": "t-00-15-03"
+        },
+        {
+          "start": "00:19:09",
+          "start_seconds": 1149,
+          "title": "Jung, the inner world, and “ego is me when your heart is we”",
+          "play_start_seconds": 1149,
+          "play_start": "00:19:09",
+          "play_anchor": "t-00-19-09"
+        },
+        {
+          "start": "00:20:53",
+          "start_seconds": 1253,
+          "title": "Integrating the ego: the car and the traffic",
+          "play_start_seconds": 1253,
+          "play_start": "00:20:53",
+          "play_anchor": "t-00-20-53"
+        },
+        {
+          "start": "00:23:39",
+          "start_seconds": 1419,
+          "title": "Getting out of our own way",
+          "play_start_seconds": 1419,
+          "play_start": "00:23:39",
+          "play_anchor": "t-00-23-39"
+        },
+        {
+          "start": "00:27:52",
+          "start_seconds": 1672,
+          "title": "Destination mentality",
+          "play_start_seconds": 1672,
+          "play_start": "00:27:52",
+          "play_anchor": "t-00-27-52"
+        },
+        {
+          "start": "00:31:32",
+          "start_seconds": 1892,
+          "title": "Phones, comfort zones and the miracle in your pocket",
+          "play_start_seconds": 1892,
+          "play_start": "00:31:32",
+          "play_anchor": "t-00-31-32"
+        },
+        {
+          "start": "00:36:59",
+          "start_seconds": 2219,
+          "title": "The Eleusinian mysteries, and being marked by a rite of passage",
+          "play_start_seconds": 2208,
+          "play_start": "00:36:48",
+          "play_anchor": "t-00-36-48"
+        },
+        {
+          "start": "00:39:23",
+          "start_seconds": 2363,
+          "title": "Why our culture isn’t good at making adults",
+          "play_start_seconds": 2363,
+          "play_start": "00:39:23",
+          "play_anchor": "t-00-39-23"
+        },
+        {
+          "start": "00:40:31",
+          "start_seconds": 2431,
+          "title": "Can capitalism and the spiritual life get along?",
+          "play_start_seconds": 2431,
+          "play_start": "00:40:31",
+          "play_anchor": "t-00-40-31"
+        },
+        {
+          "start": "00:42:27",
+          "start_seconds": 2547,
+          "title": "Where are we headed? Little moments of growth",
+          "play_start_seconds": 2547,
+          "play_start": "00:42:27",
+          "play_anchor": "t-00-42-27"
+        },
+        {
+          "start": "00:47:34",
+          "start_seconds": 2854,
+          "title": "Dieter’s books and Way Past Okay",
+          "play_start_seconds": 2854,
+          "play_start": "00:47:34",
+          "play_anchor": "t-00-47-34"
+        },
+        {
+          "start": "00:49:41",
+          "start_seconds": 2981,
+          "title": "Sign-off",
+          "play_start_seconds": 2979,
+          "play_start": "00:49:39",
+          "play_anchor": "t-00-49-39"
+        }
+      ],
+      "quotes": []
     }
   ],
   "topics": [
@@ -25822,7 +25998,7 @@
       "slug": "awakening-mystical",
       "title": "Awakening & Mystical Experience",
       "blurb": "Kundalini, mystical practice, spiritual emergency, and awakening stories.",
-      "count": 20
+      "count": 21
     },
     {
       "slug": "healing-trauma-therapy",

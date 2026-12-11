@@ -4,7 +4,7 @@ Paste the chapters URL into each episode in Transistor so the feed can emit a `p
 
 Each file is Podcasting 2.0 chapters JSON version 1.2.0. `startTime` is the published chapter clock from the archive, not the speech-aligned play start.
 
-Generated 2026-12-11. 123 episode files.
+Generated 2026-12-11. 124 episode files.
 
 | Episode | Guest | Title | Chapters | URL |
 |---|---|---|---:|---|
@@ -131,3 +131,4 @@ Generated 2026-12-11. 123 episode files.
 | 0002 | Rob Gonzalez of EYE Clothing | Growth hard work vision and raves | 13 | https://junkyardlovejakesbot.github.io/junkyard-love-archive/chapters/0002-rob-gonzalez-of-eye-clothing.json |
 | 0126 | Jess Soto | A Great Love Story | 28 | https://junkyardlovejakesbot.github.io/junkyard-love-archive/chapters/0126-jess-soto-a-great-love-story.json |
 | 0127 | Nate Rifkin | The Standing Meditation (From the Vault) | 34 | https://junkyardlovejakesbot.github.io/junkyard-love-archive/chapters/0127-nate-rifkin-from-the-vault-the-standing-meditation.json |
+| 0128 | Dieter Randolph | Funerals, Meaning and Quitting the Numbers Game (From the Vault) | 19 | https://junkyardlovejakesbot.github.io/junkyard-love-archive/chapters/0128-dieter-randolph-from-the-vault-funerals-meaning.json |

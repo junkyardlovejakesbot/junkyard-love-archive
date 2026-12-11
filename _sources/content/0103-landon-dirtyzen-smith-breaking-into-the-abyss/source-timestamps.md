@@ -3,7 +3,7 @@
 - [00:00:20](#t-00-00-20) — Opening — welcome Landon / bio ask
 - [00:38:10](#t-00-38-10) — Tarot as present-moment mirror / God or source / discernment
 - [00:42:42](#t-00-42-42) — Algorithm feeds, attachments, and addictive scrolling of readings
-- [00:48:01](#t-00-48-01) — Jacob’s kitchen / breeze story (set for Landon’s trip share)
+- [00:48:01](#t-00-48-01) — Landon’s mushroom trip: “everything makes sense,” then a bad trip alone in the basement
 - [00:49:20](#t-00-49-20) — Mushroom trip — deepest fears, feeling alone, propelling the path
 - [00:56:26](#t-00-56-26) — Alone / lighting / set and setting / integration after
 - [00:57:42](#t-00-57-42) — Two sides of the coin / Osho chillstep mix / “I don’t exist”

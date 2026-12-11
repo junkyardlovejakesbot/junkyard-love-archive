@@ -1,9 +1,9 @@
 # Search gaps — Ask the Junkyard
 
-Generated: 2026-12-11T14:55:51Z
+Generated: 2026-12-11T18:02:58Z
 
-- Candidate chapters (non-host_open, non-bumper): **2438**
-- Indexed: **2438**
+- Candidate chapters (non-host_open, non-bumper): **2456**
+- Indexed: **2456**
 - Skipped: **0**
 - Search emit: **sharded ×3**
 

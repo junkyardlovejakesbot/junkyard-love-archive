@@ -1,0 +1,21 @@
+(Published chapters — Transistor chapters.json from the feed. The description's own timestamp list differs at 0:55 and is kept verbatim in the description copy.)
+
+- [00:00:00](#t-00-00-00) — Intro: From the Vault, recorded September 30, 2021
+- [00:00:08](#t-00-00-08) — Welcome, and Dieter’s story: a third-generation minister
+- [00:00:55](#t-00-00-55) — Funerals, and what people actually remember about a life (Meaningfullfilled)
+- [00:05:52](#t-00-05-52) — Why do we hide from death?
+- [00:08:26](#t-00-08-26) — Gratitude, rites of passage and slowing down
+- [00:09:51](#t-00-09-51) — Everybody is already good at meaningful moments
+- [00:13:04](#t-00-13-04) — The carrot on a stick, and coming to spirituality late
+- [00:15:56](#t-00-15-56) — Something bigger than you, and serving other people
+- [00:19:09](#t-00-19-09) — Jung, the inner world, and “ego is me when your heart is we”
+- [00:20:53](#t-00-20-53) — Integrating the ego: the car and the traffic
+- [00:23:39](#t-00-23-39) — Getting out of our own way
+- [00:27:52](#t-00-27-52) — Destination mentality
+- [00:31:32](#t-00-31-32) — Phones, comfort zones and the miracle in your pocket
+- [00:36:59](#t-00-36-59) — The Eleusinian mysteries, and being marked by a rite of passage
+- [00:39:23](#t-00-39-23) — Why our culture isn’t good at making adults
+- [00:40:31](#t-00-40-31) — Can capitalism and the spiritual life get along?
+- [00:42:27](#t-00-42-27) — Where are we headed? Little moments of growth
+- [00:47:34](#t-00-47-34) — Dieter’s books and Way Past Okay
+- [00:49:41](#t-00-49-41) — Sign-off

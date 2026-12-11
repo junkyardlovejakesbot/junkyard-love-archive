@@ -1,0 +1,6 @@
+- Website and blog: 
+- About Dieter: 
+- YouTube: 
+- Bluesky: 
+- Meaningfullfilled (BookBaby): 
+- Branching In (ThriftBooks): 
