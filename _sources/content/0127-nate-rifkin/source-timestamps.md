@@ -1,0 +1,36 @@
+(Published chapters — RSS/Transistor chapters.json, identical)
+
+- [00:00:00](#t-00-00-00) — Intro: From the Vault, recorded September 21, 2021
+- [00:00:08](#t-00-00-08) — Welcome, and why Nate was standing in a park
+- [00:02:51](#t-00-02-51) — The standing posture, step by step
+- [00:05:23](#t-00-05-23) — How is standing a meditation? Chi, fascia and meridians
+- [00:08:14](#t-00-08-14) — Stored emotion, and the looping thoughts that fade
+- [00:09:47](#t-00-09-47) — What happens in the mind while standing
+- [00:11:49](#t-00-11-49) — Sam Harris, the reflection in the window, and different paths to the same place
+- [00:13:41](#t-00-13-41) — Nate’s backstory: from self-help to Taoism
+- [00:14:46](#t-00-14-46) — A hard home, college, and the vision board
+- [00:17:47](#t-00-17-47) — Debt, a low point, and finding Taoism
+- [00:19:40](#t-00-19-40) — Glowing like the sun, and a promise to the practice
+- [00:20:23](#t-00-20-23) — How life is now: gradual change, and a lot of work
+- [00:21:28](#t-00-21-28) — Jacob’s own meditation moments, and looking back with gratitude
+- [00:26:42](#t-00-26-42) — Why sharing these experiences matters
+- [00:29:49](#t-00-29-49) — Paths up the same mountain
+- [00:31:45](#t-00-31-45) — Not growing up religious, and wanting proof
+- [00:33:59](#t-00-33-59) — Why Taoism, and meditation beyond the apps
+- [00:36:22](#t-00-36-22) — Past lives, and not throwing out the baby with the bathwater
+- [00:38:21](#t-00-38-21) — What monasteries were for
+- [00:39:52](#t-00-39-52) — How Taoism shapes everyday life
+- [00:44:07](#t-00-44-07) — Parents, children, and what we pick up from the people around us
+- [00:45:43](#t-00-45-43) — Posture and awareness
+- [00:48:58](#t-00-48-58) — Lungs, grief, and posture: “factory settings”
+- [00:51:34](#t-00-51-34) — Old memories that surface when the shoulders drop
+- [00:52:55](#t-00-52-55) — When the energy body changes, posture follows
+- [00:53:12](#t-00-53-12) — Holding patterns, trauma, and old texts
+- [00:58:05](#t-00-58-05) — Martial arts roots: relax instead of resisting
+- [01:01:45](#t-01-01-45) — A child on the floor, and where tension helps
+- [01:02:34](#t-01-02-34) — Alan Watts and letting go
+- [01:03:26](#t-01-03-26) — The book, and writing
+- [01:05:17](#t-01-05-17) — Looking back on the hard years
+- [01:05:45](#t-01-05-45) — Where to find the book
+- [01:06:28](#t-01-06-28) — The audiobook, and thank-yous
+- [01:07:20](#t-01-07-20) — Sign-off

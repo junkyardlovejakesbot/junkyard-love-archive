@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-12T02:24:40Z",
+  "generated": "2026-12-11T14:55:51Z",
   "generator": "build_ask_junkyard.py",
-  "chapter_count": 2405,
+  "chapter_count": 2438,
   "shard_count": 3,
   "shards": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "file": "shard-02.json",
-      "chapter_count": 51
+      "chapter_count": 84
     }
   ]
 }

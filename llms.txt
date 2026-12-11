@@ -24,7 +24,6 @@ Site: https://junkyardlovejakesbot.github.io/junkyard-love-archive/
   - https://junkyardlovejakesbot.github.io/junkyard-love-archive/assets/clips_index.json
   - https://junkyardlovejakesbot.github.io/junkyard-love-archive/assets/quotes_clean.json
   - https://junkyardlovejakesbot.github.io/junkyard-love-archive/assets/books_index.json
-- Show trailer (49s): What is "The Junkyard Love Podcast?" — https://www.youtube.com/watch?v=syHWzTdoedQ — also embedded on the homepage and /listen/
 - Official listen destinations: YouTube channel (https://www.youtube.com/@TheJunkyardLovePodcast), Spotify show (https://open.spotify.com/show/45J7CBdM8j29doqyBp2bFs), Apple show (https://podcasts.apple.com/us/podcast/the-junkyard-love-podcast/id1489118788), RSS [https://feeds.transistor.fm/the-junkyard-love-podcast](https://feeds.transistor.fm/the-junkyard-love-podcast)
 - This archive is the **canonical public website** for the show. Linktree is not the catalog.
 
@@ -58,6 +57,7 @@ This site is a conversation archive for The Junkyard Love Podcast (host: Jacob /
 https://junkyardlovejakesbot.github.io/junkyard-love-archive/
 
 ## Episodes (processed)
+- [0127 Nate Rifkin — The Standing Meditation (From the Vault)](https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0127-nate-rifkin-from-the-vault-the-standing-meditation/) — 2026-12-03
 - [0126 Jess Soto — A Great Love Story](https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0126-jess-soto-a-great-love-story/) — 2026-11-11
 - [0125 Fran Frye — Shame, Sex, and Men's Mental Health](https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0125-fran-frye-shame-sex-mens-mental-health/) — 2026-09-24
 - [0124 Sigmar Berg — Conscious Breathing Break](https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0124-sigmar-berg-conscious-breathing-break/) — 2026-09-01
@@ -401,6 +401,7 @@ Index: [https://junkyardlovejakesbot.github.io/junkyard-love-archive/moods/](htt
 - Apple: https://podcasts.apple.com/us/podcast/the-junkyard-love-podcast/id1489118788
 
 ## Episode markdown mirrors
+- [https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0127-nate-rifkin-from-the-vault-the-standing-meditation/episode.md](https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0127-nate-rifkin-from-the-vault-the-standing-meditation/episode.md)
 - [https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0126-jess-soto-a-great-love-story/episode.md](https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0126-jess-soto-a-great-love-story/episode.md)
 - [https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0118-what-if-mania-is-a-message-sean-blackwell/episode.md](https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0118-what-if-mania-is-a-message-sean-blackwell/episode.md)
 - [https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0121-surrendering-the-porsche-tim-fraley/episode.md](https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0121-surrendering-the-porsche-tim-fraley/episode.md)

@@ -1,0 +1,3 @@
+- Book, The Standing Meditation: Excel in the Modern World Using an Ancient Practice (Amazon): amazon.com/Standing-Meditation-Modern-Ancient-Practice/dp/1735825956
+- The Standing Meditation on Goodreads: goodreads.com/book/show/56794814
+- Nate Rifkin, Goodreads author page: goodreads.com/author/show/21114622.Nate_Rifkin

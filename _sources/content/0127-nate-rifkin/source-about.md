@@ -1,0 +1,7 @@
+Nate Rifkin is the author of The Standing Meditation: Excel in the Modern World Using an Ancient Practice (Wood Ox Publishing, January 2021). The book draws on the Taoist mystical tradition and tells how a standing meditation practice changed his life after years of debt, depression and drinking. His publisher’s author bio says he has written marketing campaigns that generated tens of millions of dollars in sales, and in 2021 it described him as studying to become a Taoist priest and to earn a doctorate in Chinese Energetic Medicine.
+
+This is a previously unreleased conversation, recorded on September 21, 2021 and released now as part of 'From The Vault'. It was recorded over Zoom, and the audio gets rough in places.
+
+In this episode, Nate and I talk about the standing meditation. He walks through the posture step by step, and he gives his own understanding of chi, fascia and meridians. He also describes how old, unprocessed emotion and “looping thoughts” changed for him once he started practicing.
+
+We get into his backstory: growing up in a shut-down home, vision boards and goal setting that went nowhere, debt, a very low point, and how a teacher in the business world pointed him to Taoism. Along the way we talk about why Taoism, what monasteries were for, how people around us shape us, how posture and emotion connect, and why changing your posture works better by relaxing than by forcing it. Nate speaks from his own experience and training here.

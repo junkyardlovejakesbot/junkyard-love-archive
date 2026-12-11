@@ -1,8 +1,8 @@
 {
   "generated": "2026-09-24T16:34:05Z",
   "generator": "rebuild_clips_index.py",
-  "episode_count": 122,
-  "clip_count": 2478,
+  "episode_count": 123,
+  "clip_count": 2512,
   "host_open_count": 24,
   "removed_skipped": [
     "0001",
@@ -55789,6 +55789,686 @@
       "play_start_seconds": 4990,
       "play_start": "01:23:10",
       "play_anchor": "t-01-23-10"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:00:00",
+      "start_seconds": 0,
+      "title": "Intro: From the Vault, recorded September 21, 2021",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 0,
+      "play_start": "00:00:00",
+      "play_anchor": "t-00-00-00"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:00:08",
+      "start_seconds": 8,
+      "title": "Welcome, and why Nate was standing in a park",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 8,
+      "play_start": "00:00:08",
+      "play_anchor": "t-00-00-08"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:02:51",
+      "start_seconds": 171,
+      "title": "The standing posture, step by step",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 168,
+      "play_start": "00:02:48",
+      "play_anchor": "t-00-02-33"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:05:23",
+      "start_seconds": 323,
+      "title": "How is standing a meditation? Chi, fascia and meridians",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 313,
+      "play_start": "00:05:13",
+      "play_anchor": "t-00-05-13"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:08:14",
+      "start_seconds": 494,
+      "title": "Stored emotion, and the looping thoughts that fade",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 494,
+      "play_start": "00:08:14",
+      "play_anchor": "t-00-08-14"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:09:47",
+      "start_seconds": 587,
+      "title": "What happens in the mind while standing",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 587,
+      "play_start": "00:09:47",
+      "play_anchor": "t-00-09-47"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:11:49",
+      "start_seconds": 709,
+      "title": "Sam Harris, the reflection in the window, and different paths to the same place",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 682,
+      "play_start": "00:11:22",
+      "play_anchor": "t-00-10-40"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:13:41",
+      "start_seconds": 821,
+      "title": "Nate’s backstory: from self-help to Taoism",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 801,
+      "play_start": "00:13:21",
+      "play_anchor": "t-00-13-14"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:14:46",
+      "start_seconds": 886,
+      "title": "A hard home, college, and the vision board",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 877,
+      "play_start": "00:14:37",
+      "play_anchor": "t-00-14-18"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:17:47",
+      "start_seconds": 1067,
+      "title": "Debt, a low point, and finding Taoism",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 1065,
+      "play_start": "00:17:45",
+      "play_anchor": "t-00-17-45"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:19:40",
+      "start_seconds": 1180,
+      "title": "Glowing like the sun, and a promise to the practice",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 1171,
+      "play_start": "00:19:31",
+      "play_anchor": "t-00-19-22"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:20:23",
+      "start_seconds": 1223,
+      "title": "How life is now: gradual change, and a lot of work",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 1216,
+      "play_start": "00:20:16",
+      "play_anchor": "t-00-20-09"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:21:28",
+      "start_seconds": 1288,
+      "title": "Jacob’s own meditation moments, and looking back with gratitude",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 1288,
+      "play_start": "00:21:28",
+      "play_anchor": "t-00-21-28"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:26:42",
+      "start_seconds": 1602,
+      "title": "Why sharing these experiences matters",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 1573,
+      "play_start": "00:26:13",
+      "play_anchor": "t-00-25-26"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:29:49",
+      "start_seconds": 1789,
+      "title": "Paths up the same mountain",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 1782,
+      "play_start": "00:29:42",
+      "play_anchor": "t-00-29-42"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:31:45",
+      "start_seconds": 1905,
+      "title": "Not growing up religious, and wanting proof",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 1902,
+      "play_start": "00:31:42",
+      "play_anchor": "t-00-31-42"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:33:59",
+      "start_seconds": 2039,
+      "title": "Why Taoism, and meditation beyond the apps",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 2031,
+      "play_start": "00:33:51",
+      "play_anchor": "t-00-33-33"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:36:22",
+      "start_seconds": 2182,
+      "title": "Past lives, and not throwing out the baby with the bathwater",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 2179,
+      "play_start": "00:36:19",
+      "play_anchor": "t-00-36-19"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:38:21",
+      "start_seconds": 2301,
+      "title": "What monasteries were for",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 2299,
+      "play_start": "00:38:19",
+      "play_anchor": "t-00-38-12"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:39:52",
+      "start_seconds": 2392,
+      "title": "How Taoism shapes everyday life",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 2383,
+      "play_start": "00:39:43",
+      "play_anchor": "t-00-39-43"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:44:07",
+      "start_seconds": 2647,
+      "title": "Parents, children, and what we pick up from the people around us",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 2647,
+      "play_start": "00:44:07",
+      "play_anchor": "t-00-44-07"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:45:43",
+      "start_seconds": 2743,
+      "title": "Posture and awareness",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 2740,
+      "play_start": "00:45:40",
+      "play_anchor": "t-00-45-38"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:48:58",
+      "start_seconds": 2938,
+      "title": "Lungs, grief, and posture: “factory settings”",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 2935,
+      "play_start": "00:48:55",
+      "play_anchor": "t-00-48-55"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:51:34",
+      "start_seconds": 3094,
+      "title": "Old memories that surface when the shoulders drop",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 3091,
+      "play_start": "00:51:31",
+      "play_anchor": "t-00-50-48"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:52:55",
+      "start_seconds": 3175,
+      "title": "When the energy body changes, posture follows",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 3174,
+      "play_start": "00:52:54",
+      "play_anchor": "t-00-52-54"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:53:12",
+      "start_seconds": 3192,
+      "title": "Holding patterns, trauma, and old texts",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 3189,
+      "play_start": "00:53:09",
+      "play_anchor": "t-00-52-58"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "00:58:05",
+      "start_seconds": 3485,
+      "title": "Martial arts roots: relax instead of resisting",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 3484,
+      "play_start": "00:58:04",
+      "play_anchor": "t-00-58-04"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "01:01:45",
+      "start_seconds": 3705,
+      "title": "A child on the floor, and where tension helps",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 3679,
+      "play_start": "01:01:19",
+      "play_anchor": "t-01-01-17"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "01:02:34",
+      "start_seconds": 3754,
+      "title": "Alan Watts and letting go",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 3729,
+      "play_start": "01:02:09",
+      "play_anchor": "t-01-01-45"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "01:03:26",
+      "start_seconds": 3806,
+      "title": "The book, and writing",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 3806,
+      "play_start": "01:03:26",
+      "play_anchor": "t-01-03-26"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "01:05:17",
+      "start_seconds": 3917,
+      "title": "Looking back on the hard years",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 3917,
+      "play_start": "01:05:17",
+      "play_anchor": "t-01-05-17"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "01:05:45",
+      "start_seconds": 3945,
+      "title": "Where to find the book",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 3927,
+      "play_start": "01:05:27",
+      "play_anchor": "t-01-05-25"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "01:06:28",
+      "start_seconds": 3988,
+      "title": "The audiobook, and thank-yous",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 3982,
+      "play_start": "01:06:22",
+      "play_anchor": "t-01-06-22"
+    },
+    {
+      "episode_slug": "0127-nate-rifkin-from-the-vault-the-standing-meditation",
+      "episode_number": "0127",
+      "browse_title": "The Standing Meditation (From the Vault)",
+      "guest": "Nate Rifkin",
+      "start": "01:07:20",
+      "start_seconds": 4040,
+      "title": "Sign-off",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "breath-body-practice",
+        "awakening-mystical"
+      ],
+      "youtube_id": "lIisw28xYX0",
+      "host_open": false,
+      "play_start_seconds": 4021,
+      "play_start": "01:07:01",
+      "play_anchor": "t-01-07-01"
     }
   ],
   "note": "Each Archive-picks chapter is a clip. Produced intro bumper and produced outro are excluded. Summaries are grounded in transcript windows; soft ASR episodes use shorter summaries."

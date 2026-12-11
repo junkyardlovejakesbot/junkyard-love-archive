@@ -1,0 +1,6 @@
+Source: Transistor published SRT (share.transistor.fm/s/3a524554/transcript.srt, linked from the RSS item as podcast:transcript). Text and cue times are the published file, unedited.
+Video: https://www.youtube.com/watch?v=lIisw28xYX0
+Turns/paragraphs: 191
+Word count: 12396
+Speaker labels: the published SRT has no speaker labels. Labels come from the automatic speaker-labeled transcript made from the finished episode audio (vault work files), matched to the published SRT word by word; a cue that spans a speaker change takes the majority speaker, so labels can be wrong in quick exchanges.
+Cleanup: none to the words; consecutive same-speaker cues merged into paragraphs (long turns split at sentence ends). Published-audio clock (YouTube chapters = RSS chapters).
