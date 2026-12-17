@@ -396,6 +396,13 @@ Index: [https://junkyardlovejakesbot.github.io/junkyard-love-archive/moods/](htt
 - [Yanis 'Kanideis' Pisarchuk](https://junkyardlovejakesbot.github.io/junkyard-love-archive/guests/yanis-kanideis-pisarchuk/)
 - [Zach Beach](https://junkyardlovejakesbot.github.io/junkyard-love-archive/guests/zach-beach/)
 
+## Press & Reviews
+Third-party reviews of the show (not episode quotes; keep separate from the Published quotes pool).
+- Tal Gur, Elevate Society, "The Junkyard Love Podcast: Podcast Review" (published 2026-12-17): https://elevatesociety.com/the-junkyard-love-podcast-podcast-review/
+  - "The Junkyard Love Podcast offers a deeply human exploration of personal growth, consciousness, creativity, and meaningful connection."
+  - "One of the greatest strengths of The Junkyard Love Podcast is its ability to create thoughtful, emotionally honest conversations without relying on predictable self-improvement formulas."
+  - "For anyone who enjoys conversations that challenge conventional thinking while honoring the complexity of human experience, this podcast offers an engaging and refreshing alternative to traditional personal development content."
+
 ## Show links
 - YouTube: https://www.youtube.com/@TheJunkyardLovePodcast
 - Spotify: https://open.spotify.com/show/45J7CBdM8j29doqyBp2bFs
