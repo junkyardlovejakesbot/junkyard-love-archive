@@ -1,4 +1,4 @@
-# From the Vault (Recorded Sep 30, 2021): Dieter Randolph on Funerals, Meaning and Quitting the Numbers Game
+# If You Chase Something Meaningless, You End Up Feeling Meaningless, Too | Dieter Randolph (From the Vault)
 
 - Episode: 0128
 - Date: 2026-12-10

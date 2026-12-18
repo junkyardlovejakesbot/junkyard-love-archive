@@ -11,10 +11,10 @@ esc = lambda s: H.escape(s, quote=True)
 
 NUM = "0128"; SLUG = "0128-dieter-randolph-from-the-vault-funerals-meaning"; GUEST = "Dieter Randolph"; GSLUG = "dieter-randolph"
 FOLDER = SRC / "content" / "0128-dieter-randolph"
-RSS_TITLE = "From the Vault (Recorded Sep 30, 2021): Dieter Randolph on Funerals, Meaning and Quitting the Numbers Game"
+RSS_TITLE = "If You Chase Something Meaningless, You End Up Feeling Meaningless, Too | Dieter Randolph (From the Vault)"
 YT_TITLE = "From the Vault (Recorded Sep 30, 2021): Dieter Randolph – A Minister Who Doesn't Do Church"
 TITLE = RSS_TITLE
-BROWSE = "Funerals, Meaning and Quitting the Numbers Game (From the Vault)"
+BROWSE = "If You Chase Something Meaningless, You End Up Feeling Meaningless, Too (From the Vault)"
 DATE = "2026-12-10"; DUR_S = 3024; DUR = "50:24"; DUR_ISO = "PT50M24S"
 YT = "_OInu8qOfTQ"; YT_URL = f"https://www.youtube.com/watch?v={YT}"
 RSS_EP = "https://share.transistor.fm/s/04853f9f"

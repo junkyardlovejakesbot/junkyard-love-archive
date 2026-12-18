@@ -1,4 +1,4 @@
-# From the Vault (Recorded Sep 21, 2021): Nate Rifkin on The Standing Meditation
+# Can't Sit Still to Meditate? Try It Standing Up | Nate Rifkin (From the Vault)
 
 - Episode: 0127
 - Date: 2026-12-03

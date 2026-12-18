@@ -11,10 +11,10 @@ esc = lambda s: H.escape(s, quote=True)
 
 NUM = "0127"; SLUG = "0127-nate-rifkin-from-the-vault-the-standing-meditation"; GUEST = "Nate Rifkin"; GSLUG = "nate-rifkin"
 FOLDER = SRC / "content" / "0127-nate-rifkin"
-RSS_TITLE = "From the Vault (Recorded Sep 21, 2021): Nate Rifkin on The Standing Meditation"
-YT_TITLE = "From the Vault (Recorded Sep 21, 2021): Nate Rifkin on The Standing Meditation"
+RSS_TITLE = "Can't Sit Still to Meditate? Try It Standing Up | Nate Rifkin (From the Vault)"
+YT_TITLE = "Can't Sit Still to Meditate? Try It Standing Up | Nate Rifkin (From the Vault)"
 TITLE = RSS_TITLE
-BROWSE = "The Standing Meditation (From the Vault)"
+BROWSE = "Can't Sit Still to Meditate? Try It Standing Up (From the Vault)"
 DATE = "2026-12-03"; DUR_S = 4088; DUR = "1:08:08"; DUR_ISO = "PT1H8M8S"
 YT = "lIisw28xYX0"; YT_URL = f"https://www.youtube.com/watch?v={YT}"
 RSS_EP = "https://share.transistor.fm/s/3a524554"

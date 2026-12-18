@@ -130,6 +130,6 @@ Generated 2026-12-18. 125 episode files.
 | 0003 | Spencer Hicks | Ego mindfulness and consciousness | 21 | https://junkyardlovejakesbot.github.io/junkyard-love-archive/chapters/0003-spencer-hicks.json |
 | 0002 | Rob Gonzalez of EYE Clothing | Growth hard work vision and raves | 13 | https://junkyardlovejakesbot.github.io/junkyard-love-archive/chapters/0002-rob-gonzalez-of-eye-clothing.json |
 | 0126 | Jess Soto | A Great Love Story | 28 | https://junkyardlovejakesbot.github.io/junkyard-love-archive/chapters/0126-jess-soto-a-great-love-story.json |
-| 0127 | Nate Rifkin | The Standing Meditation (From the Vault) | 34 | https://junkyardlovejakesbot.github.io/junkyard-love-archive/chapters/0127-nate-rifkin-from-the-vault-the-standing-meditation.json |
-| 0128 | Dieter Randolph | Funerals, Meaning and Quitting the Numbers Game (From the Vault) | 19 | https://junkyardlovejakesbot.github.io/junkyard-love-archive/chapters/0128-dieter-randolph-from-the-vault-funerals-meaning.json |
+| 0127 | Nate Rifkin | Can't Sit Still to Meditate? Try It Standing Up (From the Vault) | 34 | https://junkyardlovejakesbot.github.io/junkyard-love-archive/chapters/0127-nate-rifkin-from-the-vault-the-standing-meditation.json |
+| 0128 | Dieter Randolph | If You Chase Something Meaningless, You End Up Feeling Meaningless, Too (From the Vault) | 19 | https://junkyardlovejakesbot.github.io/junkyard-love-archive/chapters/0128-dieter-randolph-from-the-vault-funerals-meaning.json |
 | 0129 | Iggy Perillo | What New Leaders Get Wrong About Being Clear (From the Vault) | 34 | https://junkyardlovejakesbot.github.io/junkyard-love-archive/chapters/0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong.json |
