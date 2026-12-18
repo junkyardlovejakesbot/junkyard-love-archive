@@ -1,0 +1,36 @@
+(Published chapters - Transistor chapters.json from the feed.)
+
+- [00:00:00](#t-00-00-00) - Opening
+- [00:00:10](#t-00-00-10) - Welcome, and Iggy's work at WSL Leadership
+- [00:01:59](#t-00-01-59) - Masterminds, trainings and writing
+- [00:03:12](#t-00-03-12) - Experiential education: turning experience into learning
+- [00:04:41](#t-00-04-41) - "Leadership is using your power to get things done"
+- [00:05:16](#t-00-05-16) - Being told you're a natural leader
+- [00:06:47](#t-00-06-47) - Is everyone terrible at it at first?
+- [00:07:53](#t-00-07-53) - Promoted for technical skill, now leading a team
+- [00:09:03](#t-00-09-03) - The fears leaders bring with them
+- [00:10:53](#t-00-10-53) - The drill sergeant stereotype, and the softer supervisor
+- [00:13:19](#t-00-13-19) - Why being clear makes a hard line work
+- [00:16:56](#t-00-16-56) - Deadlines, and not waffling on them
+- [00:18:28](#t-00-18-28) - Leading from the front
+- [00:20:25](#t-00-20-25) - Where leaders and teachers meet
+- [00:22:40](#t-00-22-40) - Leading people whose jobs you don't know
+- [00:24:47](#t-00-24-47) - Jocko Willink: Extreme Ownership and The Dichotomy of Leadership
+- [00:26:19](#t-00-26-19) - Starting with personal values
+- [00:28:31](#t-00-28-31) - One set of values, at work and at home
+- [00:29:41](#t-00-29-41) - Jacob on a hard stretch, and finding his values
+- [00:30:56](#t-00-30-56) - Why school rarely talks about values
+- [00:32:15](#t-00-32-15) - Valuing connection, as an introvert and an extrovert
+- [00:34:28](#t-00-34-28) - Conflict: "It's fine" (it's not fine)
+- [00:35:18](#t-00-35-18) - The fear of damaging the relationship
+- [00:38:51](#t-00-38-51) - Clearing the air after a hard conversation
+- [00:40:15](#t-00-40-15) - Front-loading: "I just need you to hear me"
+- [00:42:54](#t-00-42-54) - A recovering people pleaser, and complaining at work
+- [00:44:05](#t-00-44-05) - What complaining does for people
+- [00:50:02](#t-00-50-02) - Giving a newer coworker the benefit of your experience
+- [00:50:49](#t-00-50-49) - Role models in modern culture
+- [00:51:52](#t-00-51-52) - No perfect guru: take the pieces that fit
+- [00:55:47](#t-00-55-47) - The junkyard, and a 1987 Buick LeSabre door
+- [00:56:29](#t-00-56-29) - Learning by watching people
+- [00:57:23](#t-00-57-23) - Try it, then reflect
+- [00:58:49](#t-00-58-49) - Where to find Iggy, and sign-off

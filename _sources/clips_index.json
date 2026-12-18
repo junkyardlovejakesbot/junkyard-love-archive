@@ -1,8 +1,8 @@
 {
   "generated": "2026-09-24T16:34:05Z",
   "generator": "rebuild_clips_index.py",
-  "episode_count": 124,
-  "clip_count": 2531,
+  "episode_count": 125,
+  "clip_count": 2565,
   "host_open_count": 24,
   "removed_skipped": [
     "0001",
@@ -56830,6 +56830,652 @@
       "play_start_seconds": 2979,
       "play_start": "00:49:39",
       "play_anchor": "t-00-49-39"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:00:00",
+      "start_seconds": 0,
+      "title": "Opening",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 0,
+      "play_start": "00:00:00",
+      "play_anchor": "t-00-00-00"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:00:10",
+      "start_seconds": 10,
+      "title": "Welcome, and Iggy's work at WSL Leadership",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 10,
+      "play_start": "00:00:10",
+      "play_anchor": "t-00-00-10"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:01:59",
+      "start_seconds": 119,
+      "title": "Masterminds, trainings and writing",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 119,
+      "play_start": "00:01:59",
+      "play_anchor": "t-00-01-59"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:03:12",
+      "start_seconds": 192,
+      "title": "Experiential education: turning experience into learning",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 168,
+      "play_start": "00:02:48",
+      "play_anchor": "t-00-02-48"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:04:41",
+      "start_seconds": 281,
+      "title": "\"Leadership is using your power to get things done\"",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 281,
+      "play_start": "00:04:41",
+      "play_anchor": "t-00-04-41"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:05:16",
+      "start_seconds": 316,
+      "title": "Being told you're a natural leader",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 316,
+      "play_start": "00:05:16",
+      "play_anchor": "t-00-05-16"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:06:47",
+      "start_seconds": 407,
+      "title": "Is everyone terrible at it at first?",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 407,
+      "play_start": "00:06:47",
+      "play_anchor": "t-00-06-47"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:07:53",
+      "start_seconds": 473,
+      "title": "Promoted for technical skill, now leading a team",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 473,
+      "play_start": "00:07:53",
+      "play_anchor": "t-00-07-53"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:09:03",
+      "start_seconds": 543,
+      "title": "The fears leaders bring with them",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 543,
+      "play_start": "00:09:03",
+      "play_anchor": "t-00-09-03"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:10:53",
+      "start_seconds": 653,
+      "title": "The drill sergeant stereotype, and the softer supervisor",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 653,
+      "play_start": "00:10:53",
+      "play_anchor": "t-00-10-53"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:13:19",
+      "start_seconds": 799,
+      "title": "Why being clear makes a hard line work",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 799,
+      "play_start": "00:13:19",
+      "play_anchor": "t-00-13-19"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:16:56",
+      "start_seconds": 1016,
+      "title": "Deadlines, and not waffling on them",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 1015,
+      "play_start": "00:16:55",
+      "play_anchor": "t-00-16-55"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:18:28",
+      "start_seconds": 1108,
+      "title": "Leading from the front",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 1086,
+      "play_start": "00:18:06",
+      "play_anchor": "t-00-18-06"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:20:25",
+      "start_seconds": 1225,
+      "title": "Where leaders and teachers meet",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 1225,
+      "play_start": "00:20:25",
+      "play_anchor": "t-00-20-25"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:22:40",
+      "start_seconds": 1360,
+      "title": "Leading people whose jobs you don't know",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 1360,
+      "play_start": "00:22:40",
+      "play_anchor": "t-00-22-40"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:24:47",
+      "start_seconds": 1487,
+      "title": "Jocko Willink: Extreme Ownership and The Dichotomy of Leadership",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 1487,
+      "play_start": "00:24:47",
+      "play_anchor": "t-00-24-47"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:26:19",
+      "start_seconds": 1579,
+      "title": "Starting with personal values",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 1578,
+      "play_start": "00:26:18",
+      "play_anchor": "t-00-26-18"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:28:31",
+      "start_seconds": 1711,
+      "title": "One set of values, at work and at home",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 1711,
+      "play_start": "00:28:31",
+      "play_anchor": "t-00-28-31"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:29:41",
+      "start_seconds": 1781,
+      "title": "Jacob on a hard stretch, and finding his values",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 1781,
+      "play_start": "00:29:41",
+      "play_anchor": "t-00-29-41"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:30:56",
+      "start_seconds": 1856,
+      "title": "Why school rarely talks about values",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 1856,
+      "play_start": "00:30:56",
+      "play_anchor": "t-00-30-56"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:32:15",
+      "start_seconds": 1935,
+      "title": "Valuing connection, as an introvert and an extrovert",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 1935,
+      "play_start": "00:32:15",
+      "play_anchor": "t-00-32-15"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:34:28",
+      "start_seconds": 2068,
+      "title": "Conflict: \"It's fine\" (it's not fine)",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 2068,
+      "play_start": "00:34:28",
+      "play_anchor": "t-00-34-28"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:35:18",
+      "start_seconds": 2118,
+      "title": "The fear of damaging the relationship",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 2118,
+      "play_start": "00:35:18",
+      "play_anchor": "t-00-35-18"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:38:51",
+      "start_seconds": 2331,
+      "title": "Clearing the air after a hard conversation",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 2331,
+      "play_start": "00:38:51",
+      "play_anchor": "t-00-38-51"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:40:15",
+      "start_seconds": 2415,
+      "title": "Front-loading: \"I just need you to hear me\"",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 2415,
+      "play_start": "00:40:15",
+      "play_anchor": "t-00-40-15"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:42:54",
+      "start_seconds": 2574,
+      "title": "A recovering people pleaser, and complaining at work",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 2574,
+      "play_start": "00:42:54",
+      "play_anchor": "t-00-42-54"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:44:05",
+      "start_seconds": 2645,
+      "title": "What complaining does for people",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 2645,
+      "play_start": "00:44:05",
+      "play_anchor": "t-00-44-05"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:50:02",
+      "start_seconds": 3002,
+      "title": "Giving a newer coworker the benefit of your experience",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 3002,
+      "play_start": "00:50:02",
+      "play_anchor": "t-00-50-02"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:50:49",
+      "start_seconds": 3049,
+      "title": "Role models in modern culture",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 3049,
+      "play_start": "00:50:49",
+      "play_anchor": "t-00-50-49"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:51:52",
+      "start_seconds": 3112,
+      "title": "No perfect guru: take the pieces that fit",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 3112,
+      "play_start": "00:51:52",
+      "play_anchor": "t-00-51-52"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:55:47",
+      "start_seconds": 3347,
+      "title": "The junkyard, and a 1987 Buick LeSabre door",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 3347,
+      "play_start": "00:55:47",
+      "play_anchor": "t-00-55-47"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:56:29",
+      "start_seconds": 3389,
+      "title": "Learning by watching people",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 3389,
+      "play_start": "00:56:29",
+      "play_anchor": "t-00-56-29"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:57:23",
+      "start_seconds": 3443,
+      "title": "Try it, then reflect",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 3443,
+      "play_start": "00:57:23",
+      "play_anchor": "t-00-57-23"
+    },
+    {
+      "episode_slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "episode_number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "guest": "Iggy Perillo",
+      "start": "00:58:49",
+      "start_seconds": 3529,
+      "title": "Where to find Iggy, and sign-off",
+      "short_summary": "",
+      "long_summary": "",
+      "topic_tags": [
+        "work-money-building"
+      ],
+      "youtube_id": "00zzBMWk014",
+      "host_open": false,
+      "play_start_seconds": 3529,
+      "play_start": "00:58:49",
+      "play_anchor": "t-00-58-49"
     }
   ],
   "note": "Each Archive-picks chapter is a clip. Produced intro bumper and produced outro are excluded. Summaries are grounded in transcript windows; soft ASR episodes use shorter summaries."

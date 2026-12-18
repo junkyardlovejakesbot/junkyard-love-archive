@@ -1,0 +1,7 @@
+This is an older Junkyard Love conversation recorded with Iggy Perillo over Zoom on September 23, 2021, and newly released from the archive. It's one of the recordings I thought was corrupt or lost, and I found a way to recover it.
+
+Iggy Perillo was running WSL Leadership (Work, Sport, Life) in Portland, Oregon when we talked. Her tagline is "Do right by your people." She works with leaders and teachers on conflict, emotional intelligence, values, power dynamics and team culture, through masterminds, trainings and workshops. Before that she was an Outward Bound instructor, leading canoe and dogsled expeditions in the Boundary Waters of northern Minnesota.
+
+We talk about what leadership actually is. Iggy's broadest definition is "Leadership is using your power to get things done." From there we get into whether everyone is terrible at it when they first start, what happens when people get promoted for technical skill and suddenly have to lead a team, and why being clear works better than being loud.
+
+Then we spend a good while on values and conflict. Iggy's take is that you only have one set of values, not one for work and one for home. She says the most common way people deal with conflict is to pretend it isn't there and let it explode later ("it's fine"), and we talk about the fear of damaging the relationship, setting up a hard conversation before it starts, and what complaining at work does for people. We close on role models: there's no perfect guru, so take the pieces that fit.

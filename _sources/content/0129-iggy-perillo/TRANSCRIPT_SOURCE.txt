@@ -1,0 +1,5 @@
+Source: Transistor published transcript.txt (share.transistor.fm/s/71cea1a6/transcript.txt, linked from the RSS item as podcast:transcript). Text, timestamps, and speaker labels are the published file, unedited.
+Video: https://www.youtube.com/watch?v=00zzBMWk014
+Turns/paragraphs: 100
+Word count: 8720
+Cleanup: none to the words; published-audio clock (YouTube chapters = RSS chapters).

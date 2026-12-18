@@ -1,0 +1,6 @@
+- WSL Leadership website: https://www.wslleadership.com/
+- Books Applied Podcast: https://www.wslleadership.com/podcast
+- Speaking and workshops: https://www.wslleadership.com/speaking
+- Courses and workshops: https://wslleadership.com/courses
+- Free monthly meet-up (the power-with rewire): https://go.wslleadership.com/rewire
+- LinkedIn: https://www.linkedin.com/in/iggyperillo/

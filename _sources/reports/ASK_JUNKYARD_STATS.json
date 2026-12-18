@@ -1,10 +1,12 @@
 {
-  "generated": "2026-12-11T18:02:58Z",
-  "indexed": 2456,
-  "skipped": 0,
-  "candidates": 2456,
+  "generated": "2026-12-18T19:48:15Z",
+  "indexed": 2482,
+  "skipped": 7,
+  "candidates": 2489,
   "shard_mode": true,
   "shard_count": 3,
-  "search_bytes": 15387182,
-  "reason_counts": {}
+  "search_bytes": 15467026,
+  "reason_counts": {
+    "empty window": 7
+  }
 }

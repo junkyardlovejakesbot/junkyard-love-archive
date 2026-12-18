@@ -57,6 +57,7 @@ This site is a conversation archive for The Junkyard Love Podcast (host: Jacob /
 https://junkyardlovejakesbot.github.io/junkyard-love-archive/
 
 ## Episodes (processed)
+- [0129 Iggy Perillo - What New Leaders Get Wrong About Being Clear (From the Vault)](https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong/) - 2026-12-17
 - [0128 Dieter Randolph — Funerals, Meaning and Quitting the Numbers Game (From the Vault)](https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0128-dieter-randolph-from-the-vault-funerals-meaning/) — 2026-12-10
 - [0127 Nate Rifkin — The Standing Meditation (From the Vault)](https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0127-nate-rifkin-from-the-vault-the-standing-meditation/) — 2026-12-03
 - [0126 Jess Soto — A Great Love Story](https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0126-jess-soto-a-great-love-story/) — 2026-11-11
@@ -409,6 +410,7 @@ Third-party reviews of the show (not episode quotes; keep separate from the Publ
 - Apple: https://podcasts.apple.com/us/podcast/the-junkyard-love-podcast/id1489118788
 
 ## Episode markdown mirrors
+- [https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong/episode.md](https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong/episode.md)
 - [https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0128-dieter-randolph-from-the-vault-funerals-meaning/episode.md](https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0128-dieter-randolph-from-the-vault-funerals-meaning/episode.md)
 - [https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0127-nate-rifkin-from-the-vault-the-standing-meditation/episode.md](https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0127-nate-rifkin-from-the-vault-the-standing-meditation/episode.md)
 - [https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0126-jess-soto-a-great-love-story/episode.md](https://junkyardlovejakesbot.github.io/junkyard-love-archive/episodes/0126-jess-soto-a-great-love-story/episode.md)

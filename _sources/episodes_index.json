@@ -12,7 +12,7 @@
     "0029"
   ],
   "generated": "clip-index-rebuild",
-  "episode_count": 124,
+  "episode_count": 125,
   "episodes": [
     {
       "slug": "0125-fran-frye-shame-sex-mens-mental-health",
@@ -25991,6 +25991,302 @@
         }
       ],
       "quotes": []
+    },
+    {
+      "slug": "0129-iggy-perillo-from-the-vault-what-new-leaders-get-wrong",
+      "number": "0129",
+      "browse_title": "What New Leaders Get Wrong About Being Clear (From the Vault)",
+      "canonical_title": "What New Leaders Get Wrong About Being Clear | Iggy Perillo (From the Vault)",
+      "guest": "Iggy Perillo",
+      "duration": "1:00:28",
+      "duration_seconds": 3628,
+      "date": "2026-12-17",
+      "youtube_id": "00zzBMWk014",
+      "youtube_url": "https://www.youtube.com/watch?v=00zzBMWk014",
+      "spotify_show": "https://open.spotify.com/show/45J7CBdM8j29doqyBp2bFs",
+      "apple_show": "https://podcasts.apple.com/us/podcast/the-junkyard-love-podcast/id1489118788",
+      "rss_url": "https://share.transistor.fm/s/71cea1a6",
+      "topics": [
+        {
+          "slug": "work-money-building",
+          "title": "Work, Money & Building"
+        }
+      ],
+      "chapters": [
+        {
+          "start": "00:00:00",
+          "start_seconds": 0,
+          "title": "Opening",
+          "play_start_seconds": 0,
+          "play_start": "00:00:00",
+          "play_anchor": "t-00-00-00"
+        },
+        {
+          "start": "00:00:10",
+          "start_seconds": 10,
+          "title": "Welcome, and Iggy's work at WSL Leadership",
+          "play_start_seconds": 10,
+          "play_start": "00:00:10",
+          "play_anchor": "t-00-00-10"
+        },
+        {
+          "start": "00:01:59",
+          "start_seconds": 119,
+          "title": "Masterminds, trainings and writing",
+          "play_start_seconds": 119,
+          "play_start": "00:01:59",
+          "play_anchor": "t-00-01-59"
+        },
+        {
+          "start": "00:03:12",
+          "start_seconds": 192,
+          "title": "Experiential education: turning experience into learning",
+          "play_start_seconds": 168,
+          "play_start": "00:02:48",
+          "play_anchor": "t-00-02-48"
+        },
+        {
+          "start": "00:04:41",
+          "start_seconds": 281,
+          "title": "\"Leadership is using your power to get things done\"",
+          "play_start_seconds": 281,
+          "play_start": "00:04:41",
+          "play_anchor": "t-00-04-41"
+        },
+        {
+          "start": "00:05:16",
+          "start_seconds": 316,
+          "title": "Being told you're a natural leader",
+          "play_start_seconds": 316,
+          "play_start": "00:05:16",
+          "play_anchor": "t-00-05-16"
+        },
+        {
+          "start": "00:06:47",
+          "start_seconds": 407,
+          "title": "Is everyone terrible at it at first?",
+          "play_start_seconds": 407,
+          "play_start": "00:06:47",
+          "play_anchor": "t-00-06-47"
+        },
+        {
+          "start": "00:07:53",
+          "start_seconds": 473,
+          "title": "Promoted for technical skill, now leading a team",
+          "play_start_seconds": 473,
+          "play_start": "00:07:53",
+          "play_anchor": "t-00-07-53"
+        },
+        {
+          "start": "00:09:03",
+          "start_seconds": 543,
+          "title": "The fears leaders bring with them",
+          "play_start_seconds": 543,
+          "play_start": "00:09:03",
+          "play_anchor": "t-00-09-03"
+        },
+        {
+          "start": "00:10:53",
+          "start_seconds": 653,
+          "title": "The drill sergeant stereotype, and the softer supervisor",
+          "play_start_seconds": 653,
+          "play_start": "00:10:53",
+          "play_anchor": "t-00-10-53"
+        },
+        {
+          "start": "00:13:19",
+          "start_seconds": 799,
+          "title": "Why being clear makes a hard line work",
+          "play_start_seconds": 799,
+          "play_start": "00:13:19",
+          "play_anchor": "t-00-13-19"
+        },
+        {
+          "start": "00:16:56",
+          "start_seconds": 1016,
+          "title": "Deadlines, and not waffling on them",
+          "play_start_seconds": 1015,
+          "play_start": "00:16:55",
+          "play_anchor": "t-00-16-55"
+        },
+        {
+          "start": "00:18:28",
+          "start_seconds": 1108,
+          "title": "Leading from the front",
+          "play_start_seconds": 1086,
+          "play_start": "00:18:06",
+          "play_anchor": "t-00-18-06"
+        },
+        {
+          "start": "00:20:25",
+          "start_seconds": 1225,
+          "title": "Where leaders and teachers meet",
+          "play_start_seconds": 1225,
+          "play_start": "00:20:25",
+          "play_anchor": "t-00-20-25"
+        },
+        {
+          "start": "00:22:40",
+          "start_seconds": 1360,
+          "title": "Leading people whose jobs you don't know",
+          "play_start_seconds": 1360,
+          "play_start": "00:22:40",
+          "play_anchor": "t-00-22-40"
+        },
+        {
+          "start": "00:24:47",
+          "start_seconds": 1487,
+          "title": "Jocko Willink: Extreme Ownership and The Dichotomy of Leadership",
+          "play_start_seconds": 1487,
+          "play_start": "00:24:47",
+          "play_anchor": "t-00-24-47"
+        },
+        {
+          "start": "00:26:19",
+          "start_seconds": 1579,
+          "title": "Starting with personal values",
+          "play_start_seconds": 1578,
+          "play_start": "00:26:18",
+          "play_anchor": "t-00-26-18"
+        },
+        {
+          "start": "00:28:31",
+          "start_seconds": 1711,
+          "title": "One set of values, at work and at home",
+          "play_start_seconds": 1711,
+          "play_start": "00:28:31",
+          "play_anchor": "t-00-28-31"
+        },
+        {
+          "start": "00:29:41",
+          "start_seconds": 1781,
+          "title": "Jacob on a hard stretch, and finding his values",
+          "play_start_seconds": 1781,
+          "play_start": "00:29:41",
+          "play_anchor": "t-00-29-41"
+        },
+        {
+          "start": "00:30:56",
+          "start_seconds": 1856,
+          "title": "Why school rarely talks about values",
+          "play_start_seconds": 1856,
+          "play_start": "00:30:56",
+          "play_anchor": "t-00-30-56"
+        },
+        {
+          "start": "00:32:15",
+          "start_seconds": 1935,
+          "title": "Valuing connection, as an introvert and an extrovert",
+          "play_start_seconds": 1935,
+          "play_start": "00:32:15",
+          "play_anchor": "t-00-32-15"
+        },
+        {
+          "start": "00:34:28",
+          "start_seconds": 2068,
+          "title": "Conflict: \"It's fine\" (it's not fine)",
+          "play_start_seconds": 2068,
+          "play_start": "00:34:28",
+          "play_anchor": "t-00-34-28"
+        },
+        {
+          "start": "00:35:18",
+          "start_seconds": 2118,
+          "title": "The fear of damaging the relationship",
+          "play_start_seconds": 2118,
+          "play_start": "00:35:18",
+          "play_anchor": "t-00-35-18"
+        },
+        {
+          "start": "00:38:51",
+          "start_seconds": 2331,
+          "title": "Clearing the air after a hard conversation",
+          "play_start_seconds": 2331,
+          "play_start": "00:38:51",
+          "play_anchor": "t-00-38-51"
+        },
+        {
+          "start": "00:40:15",
+          "start_seconds": 2415,
+          "title": "Front-loading: \"I just need you to hear me\"",
+          "play_start_seconds": 2415,
+          "play_start": "00:40:15",
+          "play_anchor": "t-00-40-15"
+        },
+        {
+          "start": "00:42:54",
+          "start_seconds": 2574,
+          "title": "A recovering people pleaser, and complaining at work",
+          "play_start_seconds": 2574,
+          "play_start": "00:42:54",
+          "play_anchor": "t-00-42-54"
+        },
+        {
+          "start": "00:44:05",
+          "start_seconds": 2645,
+          "title": "What complaining does for people",
+          "play_start_seconds": 2645,
+          "play_start": "00:44:05",
+          "play_anchor": "t-00-44-05"
+        },
+        {
+          "start": "00:50:02",
+          "start_seconds": 3002,
+          "title": "Giving a newer coworker the benefit of your experience",
+          "play_start_seconds": 3002,
+          "play_start": "00:50:02",
+          "play_anchor": "t-00-50-02"
+        },
+        {
+          "start": "00:50:49",
+          "start_seconds": 3049,
+          "title": "Role models in modern culture",
+          "play_start_seconds": 3049,
+          "play_start": "00:50:49",
+          "play_anchor": "t-00-50-49"
+        },
+        {
+          "start": "00:51:52",
+          "start_seconds": 3112,
+          "title": "No perfect guru: take the pieces that fit",
+          "play_start_seconds": 3112,
+          "play_start": "00:51:52",
+          "play_anchor": "t-00-51-52"
+        },
+        {
+          "start": "00:55:47",
+          "start_seconds": 3347,
+          "title": "The junkyard, and a 1987 Buick LeSabre door",
+          "play_start_seconds": 3347,
+          "play_start": "00:55:47",
+          "play_anchor": "t-00-55-47"
+        },
+        {
+          "start": "00:56:29",
+          "start_seconds": 3389,
+          "title": "Learning by watching people",
+          "play_start_seconds": 3389,
+          "play_start": "00:56:29",
+          "play_anchor": "t-00-56-29"
+        },
+        {
+          "start": "00:57:23",
+          "start_seconds": 3443,
+          "title": "Try it, then reflect",
+          "play_start_seconds": 3443,
+          "play_start": "00:57:23",
+          "play_anchor": "t-00-57-23"
+        },
+        {
+          "start": "00:58:49",
+          "start_seconds": 3529,
+          "title": "Where to find Iggy, and sign-off",
+          "play_start_seconds": 3529,
+          "play_start": "00:58:49",
+          "play_anchor": "t-00-58-49"
+        }
+      ],
+      "quotes": []
     }
   ],
   "topics": [
@@ -26034,7 +26330,7 @@
       "slug": "work-money-building",
       "title": "Work, Money & Building",
       "blurb": "Entrepreneurship, craft of work, money, and building something real.",
-      "count": 24
+      "count": 25
     },
     {
       "slug": "sobriety-substances",
